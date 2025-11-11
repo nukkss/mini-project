@@ -1,1 +1,41 @@
+<html>
+<head>
+    <title>All About Cats</title>
+</head>
+<body style="background-color:white; font-family:Arial;">
 
+    <h1>Cats</h1>
+
+    <p><b>Cats</b> are one of the most <em>adorable</em> and <mark>independent</mark> pets loved all around the world. 
+    They are <u>graceful</u>, <strong>intelligent</strong>, and can be <small>playful</small> companions. 
+    Many people find them <del>boring</del> <ins>relaxing and affectionate</ins>.</p>
+
+    <img src="C:\Users\jaina\Downloads\cat.jpeg"  alt="Cute Cat" width="600" height="400" style="border:3px solid black; border-radius:10px;">
+
+    <br>
+
+    <h2><u>Why Cats Are Great Pets:</u></h2>
+    <ol type="I">
+        <li>Cats are low-maintenance and clean animals.</li>
+        <li>They provide great emotional support and comfort.</li>
+        <li>Cats can adapt easily to small apartments or large homes.</li>
+    </ol>
+
+    <br>
+
+    <h2><u>Different Types of Cats:</u></h2>
+    <ul>
+        <li style="color:purple;">Persian Cat</li>
+        <li style="color:orange;">Siamese Cat</li>
+        <li style="color:green;">Maine Coon</li>
+        <li style="color:blue;">Bengal Cat</li>
+    </ul>
+
+    <br>
+
+    <p>Want to learn more about cats? 
+        Visit <a href="https://en.wikipedia.org/wiki/Cat" target="_blank">Wikipedia: Cats</a>.
+    </p>
+
+</body>
+</html>
